@@ -1,19 +1,15 @@
-# EtherLaw | Smart Legal Agreements
-> A Vitarn-HQ Project Factory Production
+# EtherLaw — Vitharn Labs prototype
 
-![LegalTech Dashboard](https://img.shields.io/badge/UI-Clean_Legal_Pro-indigo)
-![Blockchain](https://img.shields.io/badge/Tech-EVM_Secured-blue)
-![Project Type](https://img.shields.io/badge/Category-LegalTech-red)
+> Contract workflow demo. This is not a production service.
 
-## 🌟 Introduction
-EtherLaw is a professional platform for drafting and enforcing smart legal agreements. By combining the precision of law with the immutability of blockchain, it ensures that contracts are transparent, tamper-proof, and automatically executable.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/`: Interactive legal drafting and signing interface (React).
-- `docs/`: Technical specifications and decentralized law reports.
+```sh
+cd code
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the visualizer: `cd code && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.

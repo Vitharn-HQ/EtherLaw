@@ -20,7 +20,7 @@ function App() {
         <div className="flex gap-4">
           <div className="flex items-center gap-2 px-4 py-2 bg-indigo-50 rounded-full border border-indigo-100 text-indigo-700">
             <Shield size={16} />
-            <span className="text-sm font-bold">EVM Secured</span>
+            <span className="text-sm font-bold">Offline demo</span>
           </div>
         </div>
       </header>
@@ -35,10 +35,10 @@ function App() {
             <h2 className="text-3xl font-black text-slate-900 mb-8">Software Service Agreement</h2>
             <div className="space-y-6 text-slate-600 leading-relaxed max-h-[400px] overflow-y-auto pr-4 custom-scrollbar">
               <p className="font-bold text-slate-900">1. SCOPE OF WORK</p>
-              <p>The Service Provider agrees to deliver the Vitarn-HQ Project Factory modules as specified in the technical documentation. This agreement is immutable and stored on-chain.</p>
+              <p>The Service Provider agrees to deliver the Vitarn-HQ Project Factory modules as specified in the technical documentation. This is illustrative text and is not stored on-chain.</p>
               
               <p className="font-bold text-slate-900">2. PAYMENT TERMS</p>
-              <p>Payment shall be triggered automatically via smart contract escrow upon successful deployment and verification of the repository.</p>
+              <p>Sample payment clause only; no escrow or payment is executed.</p>
               
               <p className="font-bold text-slate-900">3. INTELLECTUAL PROPERTY</p>
               <p>All source code and documentation generated under this contract remain the sole property of Vitarn-HQ, as verified by the cryptographic signature attached to this block.</p>
@@ -58,7 +58,7 @@ function App() {
                   signed ? 'bg-emerald-500 text-white shadow-emerald-500/20' : 'bg-slate-900 text-white hover:bg-indigo-600 shadow-xl shadow-slate-900/10'
                 }`}
               >
-                {signed ? <><CheckCircle size={18} /> AGREEMENT SIGNED</> : <><PenTool size={18} /> SIGN CONTRACT</>}
+                {signed ? <><CheckCircle size={18} /> SAMPLE APPROVED</> : <><PenTool size={18} /> PREVIEW APPROVAL</>}
               </button>
             </div>
           </div>
